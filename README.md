@@ -33,15 +33,15 @@
 
 ```text
 
-C++            ██████████░░░░░░░░░░   51.4%
+C++            ██████████░░░░░░░░░░   51.3%
 
 PHP            ███░░░░░░░░░░░░░░░░░   15.5%
 
 Python         █░░░░░░░░░░░░░░░░░░░    6.5%
 
-HTML           █░░░░░░░░░░░░░░░░░░░    5.9%
+HTML           █░░░░░░░░░░░░░░░░░░░    5.8%
 
-C#             █░░░░░░░░░░░░░░░░░░░    5.4%
+C#             █░░░░░░░░░░░░░░░░░░░    5.7%
 
 JavaScript     █░░░░░░░░░░░░░░░░░░░    4.7%
 
@@ -65,12 +65,12 @@ CMake          ░░░░░░░░░░░░░░░░░░░░    1
 
 | Metric | Count |
 |:-------|------:|
-| **Total Contributions** | 3,027 |
-| Commits | 2,812 |
-| Pull Requests | 71 |
-| Issues Opened | 111 |
-| Repos Created | 17 |
-| **Followers** | 23 |
+| **Total Contributions** | 3,029 |
+| Commits | 2,825 |
+| Pull Requests | 75 |
+| Issues Opened | 99 |
+| Repos Created | 16 |
+| **Followers** | 24 |
 
 </div>
 
@@ -126,16 +126,16 @@ CMake          ░░░░░░░░░░░░░░░░░░░░    1
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=opencart-3x-spanish&theme=tokyonight&hide_border=true" alt="opencart-3x-spanish" />
 </a>
 
+<a href="https://github.com/aalonzolu/meshcentral-user-manager">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=meshcentral-user-manager&theme=tokyonight&hide_border=true" alt="meshcentral-user-manager" />
+</a>
+
 <a href="https://github.com/aalonzolu/Misioneros-y-Canibales">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=Misioneros-y-Canibales&theme=tokyonight&hide_border=true" alt="Misioneros-y-Canibales" />
 </a>
 
 <a href="https://github.com/aalonzolu/arducar">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=arducar&theme=tokyonight&hide_border=true" alt="arducar" />
-</a>
-
-<a href="https://github.com/aalonzolu/digifact">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=digifact&theme=tokyonight&hide_border=true" alt="digifact" />
 </a>
 
 </div>
@@ -147,5 +147,5 @@ CMake          ░░░░░░░░░░░░░░░░░░░░    1
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=aalonzolu&style=flat-square&color=6366f1" alt="Profile views" />
   <br>
-  <sub>This README updates automatically every week via GitHub Actions. Last updated: <strong>2026-12-14 06:31 UTC</strong></sub>
+  <sub>This README updates automatically every week via GitHub Actions. Last updated: <strong>2026-12-21 06:23 UTC</strong></sub>
 </div>
