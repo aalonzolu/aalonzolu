@@ -22,8 +22,8 @@
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) 
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) 
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) 
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white) 
+![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) 
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) 
 ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -33,17 +33,17 @@
 
 ```text
 
-C++            ██████████░░░░░░░░░░   51.3%
+C++            ██████████░░░░░░░░░░   50.8%
 
-PHP            ███░░░░░░░░░░░░░░░░░   15.5%
+PHP            ███░░░░░░░░░░░░░░░░░   15.6%
 
-Python         █░░░░░░░░░░░░░░░░░░░    6.5%
+Python         █░░░░░░░░░░░░░░░░░░░    6.7%
+
+C#             █░░░░░░░░░░░░░░░░░░░    5.9%
 
 HTML           █░░░░░░░░░░░░░░░░░░░    5.8%
 
-C#             █░░░░░░░░░░░░░░░░░░░    5.7%
-
-JavaScript     █░░░░░░░░░░░░░░░░░░░    4.7%
+JavaScript     █░░░░░░░░░░░░░░░░░░░    4.8%
 
 Java           █░░░░░░░░░░░░░░░░░░░    2.8%
 
@@ -65,12 +65,12 @@ CMake          ░░░░░░░░░░░░░░░░░░░░    1
 
 | Metric | Count |
 |:-------|------:|
-| **Total Contributions** | 3,029 |
-| Commits | 2,825 |
-| Pull Requests | 75 |
+| **Total Contributions** | 3,220 |
+| Commits | 3,014 |
+| Pull Requests | 76 |
 | Issues Opened | 99 |
-| Repos Created | 16 |
-| **Followers** | 24 |
+| Repos Created | 17 |
+| **Followers** | 23 |
 
 </div>
 
@@ -126,16 +126,16 @@ CMake          ░░░░░░░░░░░░░░░░░░░░    1
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=opencart-3x-spanish&theme=tokyonight&hide_border=true" alt="opencart-3x-spanish" />
 </a>
 
-<a href="https://github.com/aalonzolu/meshcentral-user-manager">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=meshcentral-user-manager&theme=tokyonight&hide_border=true" alt="meshcentral-user-manager" />
-</a>
-
 <a href="https://github.com/aalonzolu/Misioneros-y-Canibales">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=Misioneros-y-Canibales&theme=tokyonight&hide_border=true" alt="Misioneros-y-Canibales" />
 </a>
 
 <a href="https://github.com/aalonzolu/arducar">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=arducar&theme=tokyonight&hide_border=true" alt="arducar" />
+</a>
+
+<a href="https://github.com/aalonzolu/digifact">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aalonzolu&repo=digifact&theme=tokyonight&hide_border=true" alt="digifact" />
 </a>
 
 </div>
@@ -147,5 +147,5 @@ CMake          ░░░░░░░░░░░░░░░░░░░░    1
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=aalonzolu&style=flat-square&color=6366f1" alt="Profile views" />
   <br>
-  <sub>This README updates automatically every week via GitHub Actions. Last updated: <strong>2026-12-21 06:23 UTC</strong></sub>
+  <sub>This README updates automatically every week via GitHub Actions. Last updated: <strong>2026-12-28 06:25 UTC</strong></sub>
 </div>
